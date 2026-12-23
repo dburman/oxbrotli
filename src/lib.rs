@@ -4,7 +4,7 @@
 //! reads and writes it without `unsafe` and without C: anything the reference `brotli` tool
 //! writes decompresses here, and anything this crate writes decompresses with the reference.
 //!
-//! **Status:** 0.2.1. Decompression works. Compression works at qualities 4, 5 and 6, as the
+//! **Status:** 0.2.2. Decompression works. Compression works at qualities 4, 5 and 6, as the
 //! reference compresses at each: on our test corpus the output is the same size, give or take
 //! 0.5% per entry (a few bytes on the smallest), in one go or as a stream
 //! ([`StreamCompressor`]), at about the reference's speed. Quality 4 is the fastest; 5

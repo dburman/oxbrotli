@@ -14,7 +14,7 @@ concurrency:
 
 env:
   CARGO_TERM_COLOR: always
-  CARGO_DENY_VERSION: 0.20.2
+  CARGO_DENY_VERSION: 0.22.3
 
 jobs:
   check:

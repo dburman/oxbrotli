@@ -20,7 +20,7 @@ separate implementation from the RFC:
 - **No dependencies and no C:** no C compiler in the build, nothing to cross-compile but
   Rust, and nothing else to audit.
 
-**Status:** 0.2.1. Decompression is complete: everything the reference
+**Status:** 0.2.2. Decompression is complete: everything the reference
 writes, at every quality and window, decodes byte for byte, and damaged input gives an error.
 Compression works at qualities 4, 5 and 6: on the test corpus the output is the size of
 `brotli -q 4`, `-q 5` and `-q 6`'s, give or take 0.5% per entry (a few bytes on the
@@ -44,7 +44,7 @@ oxbrotli isn't on crates.io yet. Add it from Git:
 
 ```toml
 [dependencies]
-oxbrotli = { git = "https://github.com/dburman/oxbrotli", tag = "0.2.1" }
+oxbrotli = { git = "https://github.com/dburman/oxbrotli", tag = "0.2.2" }
 ```
 
 ```rust
